@@ -1,0 +1,17 @@
+Category,Goal,Frequency,Deadline,Subtasks,Priority,Description,Target_Value,Target_Unit
+Studies,Complete Flutter Course,Daily,2024-03-01,"Watch lectures; Complete exercises; Build project",High,Master Flutter development,100,hours
+Studies,Read Clean Code Book,Weekly,2024-02-28,"Read chapter; Take notes; Practice concepts",Medium,Improve coding skills,12,chapters
+Health,Morning Run,Daily,,"Warm up; Run 5km; Cool down; Stretch",High,Build cardio endurance,5,km
+Health,Meditation Practice,Daily,,"Find quiet space; Set timer; Focus on breath",Medium,Improve mental clarity,15,minutes
+Work,Launch MVP Product,Once,2024-02-15,"Finalize features; Write tests; Deploy to production",Critical,Ship first version of the product,,
+Work,Weekly Team Meeting,Weekly,,"Prepare agenda; Send invites; Follow up action items",Medium,Keep team aligned,,
+Sports,Gym Workout,Daily,,"Cardio warmup; Weight training; Core exercises",High,Build strength and fitness,60,minutes
+Sports,Swimming,Weekly,,"Warmup laps; Main set; Cool down",Medium,Improve endurance,2000,meters
+Personal,Learn Spanish,Daily,2024-06-01,"Duolingo lesson; Watch Spanish content; Practice speaking",Medium,Become conversational,30,minutes
+Personal,Side Project Development,Weekly,,"Design features; Code implementation; Test",Low,Build portfolio project,10,hours
+Finance,Track Expenses,Daily,,"Log receipts; Categorize spending; Review budget",Medium,Stay within budget,,
+Finance,Investment Research,Weekly,,"Read market news; Analyze stocks; Update portfolio",Low,Grow wealth,,
+Creativity,Drawing Practice,Daily,,"Sketch warmup; Study technique; Create piece",Medium,Improve artistic skills,30,minutes
+Creativity,Write Blog Post,Weekly,,"Research topic; Write draft; Edit and publish",Low,Share knowledge,1,post
+Mindfulness,Gratitude Journal,Daily,,"Reflect on day; Write 3 things; Express appreciation",Low,Cultivate positivity,,
+Relationships,Call Family,Weekly,,"Schedule time; Catch up; Plan visits",High,Stay connected,,

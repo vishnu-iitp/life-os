@@ -1,0 +1,6 @@
+Category,Goal,Frequency,Deadline,Subtasks,Priority,Description,Target_Value,Target_Unit
+Studies,Master Flutter Architecture,Daily,2024-12-31,"Review Riverpod docs; Practice Isar queries; Build a demo app",High,Complete the advanced course on Udemy,2,Hours
+Health,Marathon Training,Weekly,2024-06-01,"Long run (10km); Interval training; Recovery stretch",Medium,Prepare for the summer city marathon,10,km
+Finance,Save for Vacation,Monthly,2024-08-01,"Transfer to savings; Review monthly budget; Cut unnecessary subs",Medium,Save $2000 for the trip to Japan,500,USD
+Work,Launch LifeOS App,Once,2024-03-15,"Finalize UI polish; Write unit tests; Publish to Linux Store",Critical,Get the MVP live for users,,
+Personal,Read Sci-Fi Classics,Daily,,Read Dune Chapter 1; Read Foundation Chapter 1,Low,Catch up on the classics list,30,Pages
